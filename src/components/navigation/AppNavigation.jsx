@@ -3,7 +3,7 @@
 
 import React from 'react';
 import { NavigationContainer } from '@react-navigation/native';
-import { createStackNavigator } from '@react-navigation/stack';
+import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { createDrawerNavigator } from '@react-navigation/drawer';
 import { useSelector, useDispatch } from 'react-redux';
 
@@ -13,7 +13,7 @@ import DeviceNavigationDrawer from '../components/DeviceNavigationDrawer';
 import { generateDevicePageComponent } from '../features/DevicePageGenerator';
 import { updateDevice } from '../redux/slices/switchSlice';
 
-const Stack = createStackNavigator();
+const Stack = createNativeStackNavigator();
 const Drawer = createDrawerNavigator();
 
 // Main App Navigation Setup
